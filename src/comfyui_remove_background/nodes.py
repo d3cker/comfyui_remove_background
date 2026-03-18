@@ -67,7 +67,8 @@ class RemoveBackground:
                 "model": (
                     [
                         "u2net", "u2netp", "u2net_human_seg", "u2net_cloth_seg", "silueta", "isnet-general-use", "isnet-anime", "sam", 
-                        "birefnet-general", "birefnet-general-lite", "birefnet-portrait", "birefnet-dis", "birefnet-hrsod", "birefnet-cod", "birefnet-massive"
+                        "birefnet-general", "birefnet-general-lite", "birefnet-portrait", "birefnet-dis", "birefnet-hrsod", "birefnet-cod", 
+                        "birefnet-massive", "bria-rmbg"
                      ],
                     {"default": "birefnet-portrait"},
                 ),
